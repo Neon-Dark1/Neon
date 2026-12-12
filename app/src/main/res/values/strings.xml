@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Ryzen DV Studio</string>
+    <string name="studio_title">Studio HDR &amp; LUT</string>
+    <string name="home_pick_video">Pick video</string>
+    <string name="home_view_clips">View clips</string>
+    <string name="home_subtitle">SDR to HDR10 · PQ · BT.2020 · HEVC Main10</string>
+    <string name="preview_original_label">Original (SDR)</string>
+    <string name="export_button">Export HDR10</string>
+    <string name="reset_button">Reset</string>
+    <string name="stay_in_studio">Stay in studio</string>
+    <string name="view_clips">View clips</string>
+    <string name="saved_to_folder">Saved to Movies/RyzenDVStudio</string>
+    <string name="clips_empty">No exports yet, make your first one</string>
+    <string name="retry">Retry</string>
+    <string name="cancel_export">Cancel export</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_info">Control details</string>
+    <string name="cd_studio_hero">Ryzen DV Studio color grading waveform artwork</string>
+    <string name="cd_clip_thumbnail">Exported HDR10 video thumbnail</string>
+</resources>
